@@ -42,7 +42,7 @@ enum KeepScreenOn {
   duringControlled,
   serviceOn,
 }
-
+ 
 String _keepScreenOnToOption(KeepScreenOn value) {
   switch (value) {
     case KeepScreenOn.never:
